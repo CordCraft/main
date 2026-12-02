@@ -1,0 +1,96 @@
+{
+  "size": [1080, 1920],
+  "fps": 30,
+  "music": { "bpm": 104, "volume": 0.55 },
+  "brand": {
+    "colors": {
+      "bg": "#0e1f1a",
+      "bg2": "#1f4d41",
+      "deep": "#0c241e",
+      "accent": "#e4c661",
+      "gold": "#dbb038",
+      "text": "#faf8f2",
+      "muted": "#93ceb7",
+      "mint": "#c1e3d5",
+      "danger": "#e0604f"
+    },
+    "fonts": {
+      "head": { "path": "assets/Fraunces-latin.ttf", "axes": { "wght": 800, "opsz": 144, "SOFT": 50 }, "fallback": "num" },
+      "body": { "path": "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf" },
+      "bold": { "path": "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf" },
+      "num":  { "path": "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf" }
+    },
+    "handle": "hoppertax.com"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "dur": 2.8,
+      "blocks": [
+        { "text": "Paying rent in Nigeria?", "font": "bold", "size": 66, "color": "muted", "y": 0.30, "anim": "type", "type_dur": 0.55 },
+        { "text": "The new tax law", "font": "head", "size": 128, "y": 0.42, "anim": "rise", "at": 0.35 },
+        { "text": "just gave you", "font": "head", "size": 128, "y": 0.505, "anim": "rise", "at": 0.6 },
+        { "text": "a discount.", "font": "head", "size": 150, "color": "accent", "y": 0.60, "anim": "pop", "at": 0.95 }
+      ]
+    },
+    {
+      "id": "rule",
+      "dur": 4.2,
+      "bg": "deep",
+      "blocks": [
+        { "text": "RENT RELIEF · NIGERIA TAX ACT 2025", "font": "bold", "size": 40, "box": "accent", "box_text": "bg", "y": 0.27, "anim": "pop" },
+        { "text": "20%", "font": "num", "size": 300, "color": "accent", "y": 0.41, "anim": "pop", "at": 0.35 },
+        { "text": "of your yearly rent comes off your taxable income", "font": "head", "size": 88, "y": 0.56, "anim": "rise", "at": 0.8, "max_w": 0.84 },
+        { "text": "Capped at ₦500,000", "font": "bold", "size": 58, "color": "muted", "y": 0.70, "anim": "rise", "at": 1.9 }
+      ]
+    },
+    {
+      "id": "example",
+      "dur": 6.4,
+      "blocks": [
+        { "text": "SAY YOU EARN", "font": "bold", "size": 44, "color": "muted", "y": 0.22, "anim": "fade" },
+        { "text": "{n}", "count": { "from": 0, "to": 5000000, "prefix": "₦", "dur": 1.0 }, "font": "num", "size": 140, "color": "text", "y": 0.29, "at": 0.15 },
+        { "text": "AND PAY RENT OF", "font": "bold", "size": 44, "color": "muted", "y": 0.40, "anim": "fade", "at": 1.5 },
+        { "text": "{n}", "count": { "from": 0, "to": 1500000, "prefix": "₦", "dur": 0.9 }, "font": "num", "size": 140, "color": "text", "y": 0.47, "at": 1.65 },
+        { "text": "YOUR RENT RELIEF", "font": "bold", "size": 44, "color": "accent", "y": 0.60, "anim": "fade", "at": 3.1 },
+        { "text": "{n}", "count": { "from": 0, "to": 300000, "prefix": "₦", "dur": 1.0 }, "font": "num", "size": 170, "color": "accent", "y": 0.68, "at": 3.25 }
+      ]
+    },
+    {
+      "id": "payoff",
+      "dur": 6.2,
+      "bg": "deep",
+      "blocks": [
+        { "text": "Tax without it", "font": "bold", "size": 50, "color": "muted", "y": 0.25, "anim": "fade" },
+        { "text": "₦690,000", "font": "num", "size": 150, "color": "text", "y": 0.32, "anim": "rise", "at": 0.1, "strike": { "at": 2.0, "color": "danger" } },
+        { "text": "Tax with it", "font": "bold", "size": 50, "color": "accent", "y": 0.44, "anim": "fade", "at": 1.2 },
+        { "text": "{n}", "count": { "from": 690000, "to": 636000, "prefix": "₦", "dur": 1.1 }, "font": "num", "size": 150, "color": "accent", "y": 0.51, "at": 1.3 },
+        { "text": "You keep ₦54,000", "font": "head", "size": 104, "box": "accent", "box_text": "bg", "y": 0.66, "anim": "pop", "at": 3.0, "sfx": "hit" },
+        { "text": "Illustrative, before pension and other reliefs. 2026 PIT bands.", "font": "body", "size": 36, "color": "muted", "y": 0.77, "anim": "fade", "at": 3.4 }
+      ]
+    },
+    {
+      "id": "catch",
+      "dur": 4.6,
+      "blocks": [
+        { "text": "The catch?", "font": "head", "size": 150, "color": "accent", "y": 0.33, "anim": "pop" },
+        { "text": "Nobody claims it for you.", "font": "head", "size": 84, "y": 0.45, "anim": "rise", "at": 0.7, "max_w": 0.88 },
+        { "text": "Your 2026 return is due", "font": "bold", "size": 56, "color": "muted", "y": 0.58, "anim": "fade", "at": 1.7 },
+        { "text": "31 March 2027", "font": "num", "size": 110, "box": "text", "box_text": "bg", "y": 0.655, "anim": "pop", "at": 2.0 }
+      ]
+    },
+    {
+      "id": "cta",
+      "dur": 5.6,
+      "bg": "deep",
+      "blocks": [
+        { "text": "HopperTax", "font": "head", "size": 170, "color": "text", "y": 0.27, "anim": "pop" },
+        { "text": "Interviews you like a great accountant would", "font": "bold", "size": 54, "color": "mint", "y": 0.36, "anim": "rise", "at": 0.5, "max_w": 0.86 },
+        { "text": "Preparation: free", "font": "head", "size": 92, "y": 0.48, "anim": "rise", "at": 1.0 },
+        { "text": "Filing: ₦5,000", "font": "head", "size": 92, "color": "accent", "y": 0.555, "anim": "rise", "at": 1.3 },
+        { "text": "hoppertax.com", "font": "bold", "size": 70, "box": "accent", "box_text": "bg", "y": 0.67, "anim": "pop", "at": 1.9 },
+        { "text": "Send this to someone who pays rent.", "font": "bold", "size": 48, "color": "muted", "y": 0.78, "anim": "type", "at": 2.8, "type_dur": 0.9 }
+      ]
+    }
+  ]
+}
